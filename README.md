@@ -49,6 +49,8 @@ Edit
 npm run dev
 Open your browser at:
 📍 http://localhost:5173
+or 
+Hosted link: https://reverse-word-game-sigma.vercel.app/ 
 
 🗂️ Project Structure
 File/Folder	Description
